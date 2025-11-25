@@ -1,0 +1,7 @@
+{
+  "name": "MediaHook AI Studio",
+  "description": "A comprehensive AI studio featuring Gemini 2.5 Flash, Pro, and Veo video generation with a clean, typography-focused UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
